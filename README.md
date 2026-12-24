@@ -145,3 +145,20 @@ B.Tech Computer Science and Engineering
 ---
 
 This project was developed for academic learning and demonstration. Prediction results should be evaluated before using them for real business decisions.
+
+
+### 1. Dashboard Overview
+<img width="1467" height="803" alt="overview" src="https://github.com/user-attachments/assets/40e500ec-ef61-464c-a3d8-34f12ceaa2f3" /> 
+
+### 2. Customer Churn Prediction
+<img width="868" height="798" alt="prediction" src="https://github.com/user-attachments/assets/616c6697-c7ad-475d-921c-46d3feafd162" />
+
+### 3. Analytics Dashboard
+<img width="647" height="823" alt="analytics" src="https://github.com/user-attachments/assets/cdfcd768-748f-410f-9782-e3c170c1058f" />
+
+### 4. Model Performance
+<img width="735" height="824" alt="model-performance" src="https://github.com/user-attachments/assets/42106d92-12f3-4521-8e4a-176e6405c8be" />
+
+
+
+
